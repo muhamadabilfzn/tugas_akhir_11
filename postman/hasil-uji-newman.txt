@@ -1,0 +1,54 @@
+HASIL UJI API PENDAFTARAN MODUL 11 F NOMOR 2
+
+Koleksi: pendaftaran-modul11.postman_collection.json
+Runner: Newman. Server: Laravel 13.42.0 pada PHP 8.4.28.
+Basis data: SQLite sementara. Pengujian HTTP pada port 8012.
+Hasil: 39 permintaan, 57 pemeriksaan, 0 kegagalan.
+
+No. Status | Skenario
+01. 401 | Daftar pilihan prodi tanpa token
+02. 201 | Register akun A
+03. 422 | Register email duplikat ditolak
+04. 201 | Register akun B
+05. 401 | Login dengan kata sandi salah
+06. 200 | Login akun A
+07. 200 | Login akun B
+08. 200 | Profil akun A
+09. 422 | Pilihan prodi tanpa nama ditolak
+10. 201 | Buat pilihan prodi
+11. 200 | Daftar pilihan prodi A
+12. 200 | Daftar pilihan prodi B tidak memuat data A
+13. 200 | Detail pilihan prodi
+14. 200 | Ubah pilihan prodi
+15. 403 | Akun B tidak boleh mengubah pilihan A
+16. 422 | Nomor HP tidak valid
+17. 422 | Akun B tidak boleh memakai pilihan A
+18. 201 | Buat pengajuan dengan berkas
+19. 200 | Daftar pengajuan A
+20. 200 | Daftar pengajuan B tidak memuat data A
+21. 200 | Detail pengajuan
+22. 401 | Unduh berkas tanpa token ditolak
+23. 200 | Unduh berkas sebagai pemilik
+24. 403 | Unduh berkas akun lain ditolak
+25. 403 | Mengubah pengajuan akun lain ditolak
+26. 403 | Menghapus pengajuan akun lain ditolak
+27. 200 | Ubah data pengajuan
+28. 200 | Ganti berkas pengajuan
+29. 422 | Format berkas salah
+30. 422 | Ukuran berkas terlalu besar
+31. 409 | Pilihan yang masih terpakai tidak bisa dihapus
+32. 200 | Hapus pengajuan sebagai pemilik
+33. 404 | Pengajuan yang dihapus tidak ditemukan
+34. 404 | Berkas pengajuan yang dihapus tidak ditemukan
+35. 200 | Hapus pilihan prodi setelah pengajuan dihapus
+36. 404 | Pilihan prodi yang dihapus tidak ditemukan
+37. 200 | Logout akun A
+38. 401 | Token yang dicabut ditolak
+39. 200 | Logout akun B
+
+Pemeriksaan setelah koleksi selesai:
+- Tidak ada berkas yang tertinggal di folder unggahan API.
+- Pilihan prodi dan pengajuan uji telah dihapus.
+- Token kedua akun uji telah dicabut.
+
+Respons mentah, kredensial akun, dan token tidak dicantumkan.
